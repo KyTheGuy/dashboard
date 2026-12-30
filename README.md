@@ -27,8 +27,6 @@ Pick the full setup guide or the short setup. You can skip either one.
 
 You need: Windows 10 or 11
 
-[!WARNING] Windows or your antivirus may warn you about this app, because it isn't signed with a paid certificate. The full source code is in the src folder, so you can read it or build it yourself. If your antivirus blocks it, <ins>leave it blocked until you're sure you trust it</ins>.
-
 🔄 UPDATES
 
 Dashboard looks for a new version twice a day, and you choose what happens:
